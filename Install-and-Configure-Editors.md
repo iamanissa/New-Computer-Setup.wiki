@@ -1,5 +1,6 @@
 ### Suggested Editors
 1. Atom (Free) - [https://atom.io/](https://atom.io/)
+    1. _Note_: Open atom go to `Atom > Install Shell Commands`
 1. Sublime Text 3 - [https://www.sublimetext.com/3](https://www.sublimetext.com/3)
 1. Visual Studio Code - [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
