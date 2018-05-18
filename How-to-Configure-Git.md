@@ -1,8 +1,10 @@
 This article explains the basic configuration details for Git. This will modify your global `~/.gitconfig` file.
 
+### Instructions
+
 Open `Terminal` on macOS or `Git Bash` on Windows. Enter each line below, one line at a time:
 
-Required Settings
+#### Required Settings
 ```
 git config --global user.name "Your Name Here"
 git config --global user.email "Your Email Here" # tip: use lowercase letters!
@@ -10,13 +12,25 @@ git config --global core.editor nano # or vi, vim, or emacs
 git config --global http.sslVerify false
 ```
 
-Recommended Settings
+#### Recommended Settings
 ```
 git config --global color.ui true
 git config --global push.default simple
 ```
+#### Recommended Aliases
+```
+git config --global alias.logg 'log --oneline --graph --decorate'
+git config --global alias.sync '!git fetch origin && git remote prune origin && :'
+git config --global alias.reebase-master '!git fetch origin master:master && git rebase master'
+git config --global alias.co checkout  # alias allows you to do `git co` instead of `git checkout`
+git config --global alias.b branch
+git config --global alias.unstage "reset HEAD --"
+git config --global alias.last "log -1 HEAD"
+git config --global alias.tree "ls-tree --full-tree -r HEAD"
+git config --global alias.ls "ls-files"
+```
 
-Verification
+#### Verification
 Open the `~/.gitconfig` file by typing `$ vim ~/.gitconfig`. At a minimum, it should have:
 ```
 [user]
@@ -28,8 +42,9 @@ Open the `~/.gitconfig` file by typing `$ vim ~/.gitconfig`. At a minimum, it sh
   editor = nano
 ```
 
-In `~/.bashrc`, `~/.bash_profile`, or `~/.zshrc`
-Alias List
+#### Alias List
+Enter this in `~/.bashrc`, `~/.bash_profile`, or `~/.zshrc`
+
 ```
 # Config aliases
 alias zshconfig="vim ~/.zshrc"
@@ -73,3 +88,4 @@ alias got='git '
 alias get='git '
 alias po="echo 'Ah push it' && git push origin && echo 'PUSH IT REAL GOOD'"
 ```
+After entering aliases don't forget to `source ~/.zshrc` or source which ever file OR restart terminal so the aliases will be set.
