@@ -22,6 +22,8 @@ Directsions can also be found [here](https://help.github.com/articles/generating
     Enter passphrase (empty for no passphrase): [Type a passphrase]
     Enter same passphrase again: [Type passphrase again]
     ```
+1. Finish the instructions from [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) for Adding your SSH key to the ssh-agent
+
 1. Set the persmissions on the ssh files and folder. If you don't do this, you may get failure message about the `.ssh` folder being insecure when you clone your first repo.
 ```
 chmod 700 ~/.ssh             # This corresponds to (drwx------)
