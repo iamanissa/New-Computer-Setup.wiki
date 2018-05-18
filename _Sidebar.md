@@ -7,4 +7,4 @@
 1. Add SSH keys to Github
 1. Install Homebrew
 1. Install Rbenv (or RVM)
-1. Install Postgres
+1.[Install Postgres](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Install-Postgres)
