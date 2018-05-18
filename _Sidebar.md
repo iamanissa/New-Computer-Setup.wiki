@@ -10,3 +10,4 @@
 1. [Install Postgres](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Install-Postgres)
 1. [Install Editors](https://github.com/SuperJones/New-Computer-Setup/wiki/Install-and-Configure-Editors)
     1. [Atom Plugins](https://github.com/SuperJones/New-Computer-Setup/wiki/Atom-Plugins)
+    1. [Gems Help](https://github.com/SuperJones/New-Computer-Setup/wiki/Gems)
