@@ -28,3 +28,4 @@ chmod 700 ~/.ssh             # This corresponds to (drwx------)
 chmod 644 ~/.ssh/id_rsa.pub  # This corresponds to (-rw-r--r--)
 chmod 600 ~/.ssh/id_rsa      # This corresponds to (-rw-------)
 ```
+When this is complete, you should have `id_rsa` and `id_rsa.pub` files inside your `~.ssh` folder.
