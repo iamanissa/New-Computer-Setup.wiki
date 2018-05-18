@@ -8,3 +8,4 @@
 1. [Install Homebrew](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Install-Homebrew)
 1. [Install Rbenv (or RVM)](https://github.com/SuperJones/New-Computer-Setup/wiki/Install-Rbenv-with-Homebrew)
 1. [Install Postgres](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Install-Postgres)
+1. [Install Editors](https://github.com/SuperJones/New-Computer-Setup/wiki/Install-and-Configure-Editors)
