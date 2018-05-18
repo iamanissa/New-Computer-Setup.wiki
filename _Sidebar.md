@@ -1,5 +1,5 @@
 ## Table Of Contents
-1. Home
+1. [Home](https://github.com/SuperJones/New-Computer-Setup/wiki)
 1. [Install Xcode](https://github.com/SuperJones/New-Computer-Setup/wiki/Install-Xcode-and-Command-Line-Tools)
 1. [Git](https://github.com/SuperJones/New-Computer-Setup/wiki/Git)
 1. [Configure Git](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Configure-Git)
