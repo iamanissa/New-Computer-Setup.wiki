@@ -40,4 +40,25 @@ $ ruby --version
 
 ### RVM
 
-To unintall do `rvm implode` 
+To unintall do `rvm implode` (¬‿¬)
+
+1. Install gpg, run: `brew install pkg-config gpg`
+2. Install RVM
+  i. The following steps come straight from [https:\rvm.io](https://rvm.io/)
+  ii. Add keys
+
+    ```bash
+    gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+    ```
+   If this is a success, you should see output like this:
+  ```
+  gpg:  /Users/$USERNAME/.gnupg/trustdb.gpg: trustdb created
+  gpg: key ...
+  ```
+
+  iii. Install RVM
+  ```bash
+   $ \curl -sSL https://get.rvm.io | bash -s stable
+   $ source $HOME/.rvm/scripts/rvm
+   $ rvm reload
+  ```
