@@ -12,10 +12,12 @@
 1. [Linter](https://atom.io/packages/linter)
     1. [linter-eslint](https://atom.io/packages/linter-eslint)
     1. [linter-scss-lint](https://atom.io/packages/linter-scss-lint)
-    1. linter-erb
-    1. linter-rubocop
+    1. [linter-erb](https://atom.io/packages/linter-erb)
+    1. [linter-rubocop](https://atom.io/packages/linter-rubocop)
 1. [Highlight-selected](https://atom.io/packages/highlight-selected)
-1. [File Icons](https://atom.io/packages/file-icons)
+1. Icons
+    1. [File Icons](https://atom.io/packages/file-icons)
+    1. [Seti-Icons](https://atom.io/packages/seti-icons)
 1. [Open Recent](https://atom.io/packages/open-recent)
 1. [Open In Browser](https://atom.io/packages/open-in-browser)
 1. [Todo-Show](https://atom.io/packages/todo-show)
