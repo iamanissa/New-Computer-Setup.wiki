@@ -20,3 +20,11 @@
 1. [Open In Browser](https://atom.io/packages/open-in-browser)
 1. [Todo-Show](https://atom.io/packages/todo-show)
 1. [Merge-conflicts](https://atom.io/packages/merge-conflicts)
+
+### Config
+Remove EOL invisibles, add this to Atom Config:
+```
+editor:
+    invisibles:
+      eol: false
+```
