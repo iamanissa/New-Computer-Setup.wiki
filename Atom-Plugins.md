@@ -24,9 +24,11 @@
 1. [Merge-conflicts](https://atom.io/packages/merge-conflicts)
 
 ### Config
-Remove EOL invisibles, add this to Atom Config:
-```
-editor:
-    invisibles:
-      eol: false
-```
+1. Show Indent Guide
+     1. Go to Settings `Command + ,` Editor tab, check "Show Indent Guide"
+1. Remove EOL invisibles, add this to Atom Config:
+    ```
+    editor:
+        invisibles:
+          eol: false
+    ```
