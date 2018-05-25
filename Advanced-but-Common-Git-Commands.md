@@ -2,9 +2,19 @@
 ```bash
 $ git checkout master
 $ git pull
-$ git checkout <branch work on>
+$ git checkout <branchname> # go to branch you are working on
 $ git rebase master
+$ git push -f
 ```
+
+OR
+
+```bash
+git fetch origin            # Updates origin/master
+git rebase origin/master    # Rebases current branch onto origin/master
+git push -f
+```
+
 ### Removing branch deleted remotely but not locally
 This also assist with autocomplete in terminal. If you have old branches, terminal will still look at those to autocomplete against, so removing them will allow terminal to only autocomplete based off active/current branches.
 
