@@ -14,6 +14,7 @@
     1. [linter-scss-lint](https://atom.io/packages/linter-scss-lint)
     1. [linter-erb](https://atom.io/packages/linter-erb)
     1. [linter-rubocop](https://atom.io/packages/linter-rubocop)
+    1. [linter-jshint](https://atom.io/packages/linter-jshint)
 1. [Highlight-selected](https://atom.io/packages/highlight-selected)
 1. Icons
     1. [File Icons](https://atom.io/packages/file-icons)
@@ -22,6 +23,7 @@
 1. [Open In Browser](https://atom.io/packages/open-in-browser)
 1. [Todo-Show](https://atom.io/packages/todo-show)
 1. [Merge-conflicts](https://atom.io/packages/merge-conflicts)
+1. [Toggle-Quotes](https://atom.io/packages/toggle-quotes)
 
 ### Config
 1. Show Indent Guide
