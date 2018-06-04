@@ -24,6 +24,9 @@
 1. [Todo-Show](https://atom.io/packages/todo-show)
 1. [Merge-conflicts](https://atom.io/packages/merge-conflicts)
 1. [Toggle-Quotes](https://atom.io/packages/toggle-quotes)
+1. [Markdown Preview Plus](https://atom.io/packages/markdown-preview-plus)
+    1. Remove keybinding that are `ctrl-shift-m` by doing `cmd + ,` and typing `ctrl-shift-m`. If emmet is using that keybinding, double click on emmet keybinding line to bring up config and delete that line. Restart atom. 
+    1. Go to setting of Markdown Preview plus and check the ["Use GitHub.com style"](https://github.com/atom/markdown-preview/issues/295)
 
 ### Config
 1. Show Indent Guide
