@@ -16,6 +16,7 @@ git config --global http.sslVerify false
 ```
 git config --global color.ui true
 git config --global push.default simple
+git config --global pager.branch false
 ```
 #### Recommended Aliases
 ```
