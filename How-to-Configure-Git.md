@@ -4,6 +4,13 @@ This article explains the basic configuration details for Git. This will modify 
 
 Open `Terminal` on macOS or `Git Bash` on Windows. Enter each line below, one line at a time:
 
+#### Settings List
+```
+git config --list # See list of setting
+git config --list --show-origin # See where that setting is defined (global, user, repo, etc...)
+```
+
+
 #### Required Settings
 ```
 git config --global user.name "Your Name Here"
