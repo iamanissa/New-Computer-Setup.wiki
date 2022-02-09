@@ -8,7 +8,7 @@ Open `Terminal` on macOS or `Git Bash` on Windows. Enter each line below, one li
 ```
 git config --global user.name "Your Name Here"
 git config --global user.email "Your Email Here" # tip: use lowercase letters!
-git config --global core.editor nano # or vi, vim, or emacs
+git config --global core.editor vim # or vi, nano, or emacs
 git config --global http.sslVerify false
 ```
 
