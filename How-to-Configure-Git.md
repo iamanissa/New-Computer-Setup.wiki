@@ -16,7 +16,7 @@ git config --global http.sslVerify false
 ```
 git config --global color.ui true
 git config --global push.default simple
-git config --global pager.branch false
+git config --global pager.branch false  # When running git branch, branches appear in same window
 ```
 #### Recommended Aliases
 ```
