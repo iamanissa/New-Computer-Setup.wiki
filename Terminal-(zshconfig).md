@@ -6,6 +6,17 @@ if [ -f /opt/local/etc/profile.d/bash_completion.sh ]; then
   . /opt/local/etc/profile.d/bash_completion.sh
 fi
 
+alias refresh-cf2-admin-environment="
+echo 'Resetting CF2 Development Environment...' &&
+echo '' &&
+echo 'Bundling, Yarning, Dockering...' &&
+echo '' &&
+bundle && yarn && make docker-down && make docker-up && sleep 15 &&
+echo 'Running migrations...' &&
+rake db:migrate && git checkout db &&
+echo '' && echo 'The cf2-admin environment has been successfully reset!!! Happy Hacking!!!'
+"
+
 ###############
 #  OH-My-ZSH  #
 ###############
