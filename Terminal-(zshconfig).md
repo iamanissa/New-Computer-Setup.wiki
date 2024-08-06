@@ -52,7 +52,7 @@ alias latr="ls -latr"
 
 # Rails
 alias rs3="rails s -p 3333 -b 0.0.0.0"
-alias jellybean="cd ~/workspace/jellybean"
+alias anyfile="cd ~/workspace/anyfile"
 
 # Bundler
 alias ber="bundle exec rspec"
