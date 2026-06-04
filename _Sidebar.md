@@ -11,5 +11,6 @@
 1. [Install Postgres](https://github.com/SuperJones/New-Computer-Setup/wiki/How-to-Install-Postgres)
 1. [Install Editors](https://github.com/SuperJones/New-Computer-Setup/wiki/Install-and-Configure-Editors)
     1. [Gems Help](https://github.com/SuperJones/New-Computer-Setup/wiki/Gems)
+    1. [Plugins](https://github.com/iamanissa/New-Computer-Setup/wiki/vsCode-Plugins)
 1. [ZSH && Oh-My-Zsh](https://github.com/SuperJones/New-Computer-Setup/wiki/ZSH-&&-Oh-My-Zsh)
     1. [zshconfig](https://github.com/SuperJones/New-Computer-Setup/wiki/Terminal-(zshconfig))
