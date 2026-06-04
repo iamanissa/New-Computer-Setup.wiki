@@ -8,5 +8,6 @@ Go [here](https://github.com/robbyrussell/oh-my-zsh) and run the wget or curl co
 Once done you should be able to install plugins and change the theme of your terminal
 
 ### Favorite Themes
+1. [awesomepanda](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#awesomepanda)
 1. [gianu](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes#gianu)
-2. [af-magic](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes#af-magic)
+1. [af-magic](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes#af-magic)
