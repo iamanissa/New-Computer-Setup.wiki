@@ -84,8 +84,10 @@ alias stl='git stash list'
 alias pop='git stash pop'
 alias got='git '
 alias get='git '
+
 alias gwip='git add -A; git rm $(git ls-files --deleted) 2> /dev/null; git commit --no-verify --no-gpg-sign -m "WIP"'
-alias gunwip='git log -n 1 | grep -q -c "WIP" && git reset HEAD~1'
+alias gunwip="git log -1 --pretty=%B | grep -q 'WIP' && git reset --soft HEAD~1 && echo 'Reset successful: Last commit was a WIP.' || echo 'No action: Last commit does not contain WIP.'"
+
 alias po="echo 'Ah push it' && git push origin && echo 'PUSH IT REAL GOOD'"
 alias mig='bundle exec rake db:{migrate,test:prepare} && git checkout db/structure.sql'
 function nuke {
